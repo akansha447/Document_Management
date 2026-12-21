@@ -1,0 +1,1 @@
+{"type":"module","scripts":{"start":"node --env-file=.env server.js","admin":"node --env-file=.env setup.js"},"dependencies":{"adm-zip":"0.5.16","bcryptjs":"2.4.3","cookie-parser":"1.4.7","express":"5.1.0","express-rate-limit":"7.5.0","jsonwebtoken":"9.0.2","multer":"2.0.2","mysql2":"3.14.0","pdf-parse":"1.1.1"}}
